@@ -40,7 +40,7 @@ page > info > info-access
     &::before {
         content: "";
         margin-right: var(--space-sm);
-        background-image: url(../../../../assets/img/info/icon_train.svg);
+        background-image: url(../img/info/icon_train.svg);
         background-size: cover;
         background-position: center;
         width: 24px;
@@ -58,7 +58,7 @@ page > info > info-access
     &::before {
         content: "";
         margin-right: var(--space-sm);
-        background-image: url(../../../../assets/img/info/icon_car.svg);
+        background-image: url(../img/info/icon_car.svg);
         background-size: cover;
         background-position: center;
         width: 24px;

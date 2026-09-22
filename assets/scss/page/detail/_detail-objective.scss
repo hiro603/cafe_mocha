@@ -37,7 +37,7 @@ page > detail > detail-objective
   &::after {
     content: "";
     display: inline-block;
-    background-image: url(../../../../assets/img/detail/chevron-down.svg);
+    background-image: url(../img/detail/chevron-down.svg);
     background-size: cover;
     background-position: center;
     width: 40px;
@@ -48,7 +48,7 @@ page > detail > detail-objective
     transform: translateX(-50%) translateY(-50%);
 
     @include f.mq() {
-      background-image: url(../../../../assets/img/detail/chevron-right.svg);
+      background-image: url(../img/detail/chevron-right.svg);
     }
   }
 

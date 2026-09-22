@@ -38,7 +38,7 @@ page > news > news-archive
     &::after {
         content: "";
         display: inline-block;
-        mask-image: url('../../../assets/img/chevron-right.svg');
+        mask-image: url('../img/chevron-right.svg');
         mask-size: contain;
         mask-repeat: no-repeat;
         mask-position: center;

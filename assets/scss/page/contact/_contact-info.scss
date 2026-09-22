@@ -102,25 +102,25 @@ page > contact > contact-info
 
 .contact-content-body-hours {
     &::before {
-        background-image: url(../../../../assets/img/info/icon-watch.svg);
+        background-image: url(../img/info/icon-watch.svg);
     }
 }
 
 .contact-content-body-address {
     &::before {
-        background-image: url(../../../../assets/img/info/icon_map.svg);
+        background-image: url(../img/info/icon_map.svg);
     }
 }
 
 .contact-content-body-tel {
     &::before {
-        background-image: url(../../../../assets/img/info/icon_phone.svg);
+        background-image: url(../img/info/icon_phone.svg);
     }
 }
 
 .contact-content-body-email {
     &::before {
-        background-image: url(../../../../assets/img/info/icon_mail.svg);
+        background-image: url(../img/info/icon_mail.svg);
     }
 }
 

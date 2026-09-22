@@ -7,7 +7,7 @@ page > top > top-news
 
 .top-news {
   @include f.mq() {
-    background-image: url(../../assets/img/news.webp);
+    background-image: url(../img/news.webp);
   }
 }
 

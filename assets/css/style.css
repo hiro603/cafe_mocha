@@ -316,8 +316,8 @@ component > button
 .c-button::after {
   content: "";
   display: inline-block;
-  -webkit-mask-image: url("../../../assets/img/arrow-right.svg");
-          mask-image: url("../../../assets/img/arrow-right.svg");
+  -webkit-mask-image: url("../img/arrow-right.svg");
+          mask-image: url("../img/arrow-right.svg");
   -webkit-mask-size: contain;
           mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -608,7 +608,7 @@ component > page-fv
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-image: url("../../../assets/img/fv2.webp");
+  background-image: url("../img/fv2.webp");
 }
 .c-page-fv::before {
   content: "";
@@ -686,8 +686,8 @@ component > breadcrumb
 .c-breadcrumb-item:not(:last-child)::after {
   content: "";
   display: inline-block;
-  -webkit-mask-image: url("../../../assets/img/chevron-right.svg");
-          mask-image: url("../../../assets/img/chevron-right.svg");
+  -webkit-mask-image: url("../img/chevron-right.svg");
+          mask-image: url("../img/chevron-right.svg");
   -webkit-mask-size: contain;
           mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -1071,7 +1071,7 @@ layout > header
 .l-accordion-trigger::after {
   content: "";
   display: inline-block;
-  background-image: url(../../assets/img/arrow-down.svg);
+  background-image: url(../img/arrow-down.svg);
   background-size: cover;
   background-position: center;
   width: 20px;
@@ -1246,7 +1246,7 @@ page > top > top-kv
 .top-fv {
   width: 100%;
   min-height: clamp(680px, 90vh, 920px);
-  background-image: url("../../../../assets/img/fv.webp");
+  background-image: url("../img/fv.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1364,7 +1364,7 @@ page > top > top-news
 */
 @media screen and (min-width: 768px) {
   .top-news {
-    background-image: url(../../assets/img/news.webp);
+    background-image: url(../img/news.webp);
   }
 }
 
@@ -1946,8 +1946,8 @@ page > about > about-company
   content: "";
   display: inline-block;
   background-color: var(--color-white);
-  -webkit-mask-image: url(../../../../assets/img/detail/external-link.svg);
-          mask-image: url(../../../../assets/img/detail/external-link.svg);
+  -webkit-mask-image: url(../img/detail/external-link.svg);
+          mask-image: url(../img/detail/external-link.svg);
   -webkit-mask-size: contain;
           mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -2142,7 +2142,7 @@ page > detail > detail-objective
 .detail-objective-list::after {
   content: "";
   display: inline-block;
-  background-image: url(../../../../assets/img/detail/chevron-down.svg);
+  background-image: url(../img/detail/chevron-down.svg);
   background-size: cover;
   background-position: center;
   width: 40px;
@@ -2155,7 +2155,7 @@ page > detail > detail-objective
 }
 @media screen and (min-width: 768px) {
   .detail-objective-list::after {
-    background-image: url(../../../../assets/img/detail/chevron-right.svg);
+    background-image: url(../img/detail/chevron-right.svg);
   }
 }
 @media screen and (min-width: 768px) {
@@ -2366,8 +2366,8 @@ page > detail > detail-result
 .detail-result-btn-link::before {
   content: "";
   display: inline-block;
-  -webkit-mask-image: url(../../../../assets/img/detail/arrow-left.svg);
-          mask-image: url(../../../../assets/img/detail/arrow-left.svg);
+  -webkit-mask-image: url(../img/detail/arrow-left.svg);
+          mask-image: url(../img/detail/arrow-left.svg);
   -webkit-mask-size: contain;
           mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -2888,8 +2888,8 @@ page > news > news-archive
 .news-item-btn::after {
   content: "";
   display: inline-block;
-  -webkit-mask-image: url("../../../assets/img/chevron-right.svg");
-          mask-image: url("../../../assets/img/chevron-right.svg");
+  -webkit-mask-image: url("../img/chevron-right.svg");
+          mask-image: url("../img/chevron-right.svg");
   -webkit-mask-size: contain;
           mask-size: contain;
   -webkit-mask-repeat: no-repeat;
@@ -2992,7 +2992,7 @@ page > info > info-access
 .info-access-train::before {
   content: "";
   margin-right: var(--space-sm);
-  background-image: url(../../../../assets/img/info/icon_train.svg);
+  background-image: url(../img/info/icon_train.svg);
   background-size: cover;
   background-position: center;
   width: 24px;
@@ -3009,7 +3009,7 @@ page > info > info-access
 .info-access-parking::before {
   content: "";
   margin-right: var(--space-sm);
-  background-image: url(../../../../assets/img/info/icon_car.svg);
+  background-image: url(../img/info/icon_car.svg);
   background-size: cover;
   background-position: center;
   width: 24px;
@@ -3310,19 +3310,19 @@ page > contact > contact-info
 }
 
 .contact-content-body-hours::before {
-  background-image: url(../../../../assets/img/info/icon-watch.svg);
+  background-image: url(../img/info/icon-watch.svg);
 }
 
 .contact-content-body-address::before {
-  background-image: url(../../../../assets/img/info/icon_map.svg);
+  background-image: url(../img/info/icon_map.svg);
 }
 
 .contact-content-body-tel::before {
-  background-image: url(../../../../assets/img/info/icon_phone.svg);
+  background-image: url(../img/info/icon_phone.svg);
 }
 
 .contact-content-body-email::before {
-  background-image: url(../../../../assets/img/info/icon_mail.svg);
+  background-image: url(../img/info/icon_mail.svg);
 }
 
 .contact-content-body-info {

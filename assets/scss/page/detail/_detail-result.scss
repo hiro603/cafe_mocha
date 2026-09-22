@@ -35,7 +35,7 @@ page > detail > detail-result
   &::before {
     content: "";
     display: inline-block;
-    mask-image: url(../../../../assets/img/detail/arrow-left.svg);
+    mask-image: url(../img/detail/arrow-left.svg);
     mask-size: contain;
     mask-repeat: no-repeat;
     mask-position: center;
