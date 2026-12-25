@@ -6,6 +6,8 @@ component > notice
 */
 .c-notice {
   font-size: 0.75rem;
-  color: var(--color-gray);
+  color: var(--color-text-secondary);
   text-align: center;
+  padding-bottom: 1.5rem;
+  background-color: var(--color-bg-main);
 }
