@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-カフェ mocha のサイト（クライアント案件）。静的 HTML + SCSS、ビルドツールなし。
+カフェ mocha のサイト（ポートフォリオ用の架空案件）。静的 HTML + SCSS、ビルドツールなし。
 
 ## 構成
 
@@ -17,4 +17,4 @@
 
 - ロゴ SVG は過去に base64 PNG 埋め込みで 2.88MB → 24.5KB に修正済み。Figma 書き出しの SVG はサイズを必ず確認
 - 既知の残件: contact.html に rel="noopener" 欠落あり（security-audit が検出済み）
-- 納品済み案件。追加要望はまず scope-negotiation スキルでスコープ判定
+- 架空案件（納品していない）。不具合は直してよい。トップに架空案件の注記（`c-notice`）を置く
